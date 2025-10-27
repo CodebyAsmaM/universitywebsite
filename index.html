@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FG Post-Graduate College</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<style>
+body {
+    font-family: Arial, sans-serif;
+}
+</style>
+</head>
+<body>
+<header class="header">
+    <nav> <a href="index.php"> <img id="logo" src="images/G_logo_1.png"> </a>
+        <div class="nav-links" id="navLinks"> <i class="fa fa-times" onClick="hideMenu()"></i>
+            <ul>
+                <li><a href="">HOME</a></li>
+                <li><a href="../subpages/program/program.php">PROGRAMS</a></li>
+                <li><a href="../subpages/gallery/gallery.php">CAMPUS</a></li>
+                <li><a href="../subpages/calender1/deadlines.php">ACADEMIC CALENDAR</a></li>
+                <li><a href="./subpages/meritlist/meritlist.php">MERIT LISTS</a></li>
+                <li><a href="../subpages/queries/queries.php">CONTACT US</a></li>
+            </ul>
+        </div>
+        <i class="fa fa-bars" onClick="showMenu()"></i> 
+    </nav>
+    <div class="center_content">
+        <div class="major_h">
+            <h1>MOTTO: LEARN TO LEAD</h1>
+        </div>
+        <div class="btn_grp">
+            <button class="round_btn"> <a href="../subpages/program/program.php">Find your Program </a></button>
+            <button class="round_btn"> Request More Info </button>
+            <button class="round_btn">
+            <a href="../../mywork/Automated_admission_system/User/Auth/signup.php">Apply Now!</a>
+            </button>
+        </div>
+    </div>
+</header>
+<section class="sec_2">
+    <div class="center_content">
+        <h1> Already applied!<br> Login to continue your path to excellence</h1>
+        <div class="btn_grp">
+            <button class="round_btn"> 
+                <a href="Auth/index.php">Access Your Dashboard! </a>
+            </button>
+        </div>
+    </div>
+</section>
+<section class="sec_3">
+    <div class="heading"> <img src="images/Bullet.png">
+        <h2>About Us</h2>
+    </div>
+    <div class="paras">
+        <p>Federal Govt. Postgraduate College for Women Wah Cantt is one of the leading colleges in the region of Wah Cantt where women of the future  enter to get education and leave to educate others.</p>
+        <p>This College is providing quality education to  the women, who want to get more education and excel in their practical  life. The female students, who pass their matric class annual exams,  they look for the suitable college, which offers quality education in  science, humanities, commerce, information technology, business  administration and computer science. The college offers admissions to the students in intermediate and bachelor degree programs in various  disciplines.</p>
+    </div>
+</section>
+<section class="principle_msg">
+    <div id="msg_block">
+        <div class="wrap">
+            <div class="m c1">
+                <div class="m q1"> <img class="o_q" src="images/quote.png"> </div>
+                <img class="p_img" src="images/prin.jpg"> </div>
+            <div class="m c2">
+                <div class="p_m">
+                    <p>⁨⁨Dear scholars! together with my dedicated team, I, as the Principal of this prestigious institution, am leading with staunch principles, dissipating ignorance and fostering acquisition of substantial and  refined knowledge among students, who are working with full devotion. </p>
+                    <br>
+                    <p>My main objective is to groom my students into balanced personalities. I want my students to stay motivated, rely on your abilities and always  strive to bring in the best in you. The struggle of today will result in developing the strength you need for tomorrow. Don’t be scared of  failure, keep your spirits high, set lofty goals and make efforts whole  heartdly. Best of Luck!</p>
+                    <br>
+                    <h3> -Principle </h3>
+                </div>
+                <div class="m q2"> <img id="c_q" src="images/double-quotes.png"> </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+   
+
+<script>
+        document.addEventListener('DOMContentLoaded', function() {
+    // Open detail panel
+    document.querySelectorAll('.card-footer').forEach(button => {
+        button.addEventListener('click', function() {
+            const card = this.closest('.card');
+            const id = card.dataset.id;
+            const panel = document.getElementById(`detail-${id}`);
+            
+            // Create overlay
+            const overlay = document.createElement('div');
+            overlay.className = 'overlay';
+            document.body.appendChild(overlay);
+            overlay.style.display = 'block';
+            
+            // Show panel
+            panel.classList.add('active');
+            document.body.classList.add('panel-open');
+            
+            // Close when clicking overlay or X button
+            overlay.addEventListener('click', closePanel);
+            panel.querySelector('.close-btn').addEventListener('click', closePanel);
+            
+            function closePanel() {
+                panel.classList.remove('active');
+                overlay.style.display = 'none';
+                document.body.classList.remove('panel-open');
+                setTimeout(() => overlay.remove(), 300);
+            }
+            
+            // Close when pressing Escape key
+            document.addEventListener('keydown', function escapeClose(e) {
+                if (e.key === 'Escape') {
+                    closePanel();
+                    document.removeEventListener('keydown', escapeClose);
+                }
+            });
+        });
+    });
+});
+    const Containers = [...document.querySelectorAll('.slider-container')];
+const nxtBtn = [...document.querySelectorAll('.nxt-btn')];
+const preBtn = [...document.querySelectorAll('.pre-btn')];
+
+Containers.forEach((item, i) => {
+    let containerDimensions = item.getBoundingClientRect();
+    let containerWidth = containerDimensions.width;
+
+    nxtBtn[i].addEventListener('click', () => {
+        item.scrollLeft += containerWidth;
+    })
+
+    preBtn[i].addEventListener('click', () => {
+        item.scrollLeft -= containerWidth;
+    })
+});
+
+  </script>
+</section>
+<section id="l_s">
+    <div id="container"> <img src="images/v_dots.png">
+        <div class="content">
+            <div class="major_h">
+                <h1><u>GEARED UP FOR THE FUTURE</u></h1>
+            </div>
+            <div class="btn_grp">
+                <button class="round_btn"> Visit Us! </button>
+                <button class="round_btn" style="background-color: #FFCE2D; color: #7b0000"> 
+            <a href="Auth/signup.php">Apply Now!</a>
+                </button>
+                <button class="round_btn"> What's New! </button>
+            </div>
+        </div>
+    </div>
+    <div id="bar"> </div>
+</section>
+<footer>
+    <div  class="f_section">
+        <table class="footer">
+            <tr>
+                <td><div class="f_col col1">
+                        <div class="logo-container"> <img src="images/logos-removebg-preview.png" alt="FG Post-Graduate College Logo" class="logo">
+                            <h1 class="college-name">FG POST-GRADUATE <br>
+                                COLLEGE</h1>
+                            <p class="established">ESTABLISHED&nbsp;1954</p>
+                        </div>
+                        <div class="social-icons"> 
+                            <a href="https://www.facebook.com/people/Fg-Postgraduate-College-for-Women-Wah-Cantt/100057038576428/?sk=about"> 
+                                <img src="images/facebook.png" alt="Facebook"> 
+                            </a> 
+                            <a href="https://www.youtube.com/@fgeimediaofficial"> 
+                                <img src="images/yt.png" alt="YouTube">
+                            </a> 
+                            <a href="../User - Copy/fg.pgc.wah@gmail.com">
+                                <img src="images/gmail.png" alt="Gmail">
+                            </a> </div>
+                    </div></td>
+                <td><div class="f_col col2">
+                        <p>F.G Postgraduate College for Women</p>
+                        <p>The Mall<br>
+                            Wah Cantt, Punjab, Pakistan</p>
+                        <br>
+                        <p>0519-314313</p>
+                        <p>fg.pgc.wah@gmail.com</p>
+                        <br>
+                        <a href="#">Home</a> <a href="../subpages/gallery/gallery.php">Campus</a>
+                         <a href="../subpages/calender1/deadlines.php">Important Dates</a> </div></td>
+                <td><div class="f_col col3"> <a href="../subpages/news/news.php">FAQs</a>
+                 <a href="../subpages/news/news.php">News</a>
+                 <a href="Auth/signup.php">Click Here To Apply</a>
+                  <a href="../subpages/program/program.php">Merit List</a> 
+                  <a href="../subpages/policy/policy.php">Admission Policies</a> 
+                  <a href="../subpages/program/program.php">Programs &amp; Eligibility Criteria</a>
+                   <a href="../subpages/queries/queries.php">Contact Us</a> </div></td>
+            </tr>
+        </table>
+    </div>
+    <div class="chatbot-helper">How can I help you?</div>
+    <button class="chatbot-button" onclick="toggleChat()">💬</button>
+    <div class="chatbot-window" id="chatWindow">
+        <div class="chat-header">Ask ChatBot</div>
+        <div class="chat-body" id="chatBody">
+            <div class="message">Hi,i am ChatBot. How can I assist you?</div>
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chatInput" placeholder="Ask a question...">
+            <button onclick="sendMessage()">➤</button>
+        </div>
+    </div>
+    <div class="copyright"> &copy;fgpg, All Rights Reserved </div>
+</footer>
+<script>
+    var navLinks = document.getElementById("navLinks"); 
+function showMenu() { 
+navLinks.style.right = "0"; 
+} 
+function hideMenu(){ 
+navLinks.style.right = "-250px"; 
+}
+    
+    function toggleChat() {
+        var chatWindow = document.getElementById("chatWindow");
+        chatWindow.style.display = chatWindow.style.display === "none" || chatWindow.style.display === "" ? "flex" : "none";
+    }
+
+    function sendMessage() {
+        var input = document.getElementById("chatInput");
+        var message = input.value.trim();
+        if (message === "") return;
+        
+        var chatBody = document.getElementById("chatBody");
+        var userMessage = document.createElement("div");
+        userMessage.className = "message user-message";
+        userMessage.textContent = message;
+        chatBody.appendChild(userMessage);
+        
+        setTimeout(() => {
+            var botReply = document.createElement("div");
+            botReply.className = "message";
+            botReply.textContent = "Sorry, I am just a basic bot!";
+            chatBody.appendChild(botReply);
+        }, 1000);
+        
+        input.value = "";
+        chatBody.scrollTop = chatBody.scrollHeight;
+    }
+
+    // Helper text ko auto toggle karne ka function
+    function toggleHelperText() {
+        var helperText = document.querySelector(".chatbot-helper");
+        setInterval(() => {
+            helperText.style.display = (helperText.style.display === "none") ? "block" : "none";
+        }, 10000); // Har 10 sec baad show/hide hoga
+    }
+
+    // Page load hone par helper text cycle start kare
+    window.onload = function() {
+        toggleHelperText();
+    }
+</script>
+</body>
+</html>
